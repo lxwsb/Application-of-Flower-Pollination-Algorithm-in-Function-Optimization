@@ -1,0 +1,2 @@
+fit_func,rounds,total_spend,average_spend,std,mean,best_fit,worst_fit
+rastrigin,24,860.7532947063446,35.86472061276436,17.43786045226704,129.44450618909684,[88.44615339],[168.0744914]

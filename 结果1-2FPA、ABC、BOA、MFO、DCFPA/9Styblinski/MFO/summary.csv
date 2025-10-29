@@ -1,0 +1,2 @@
+fit_func,rounds,total_spend,average_spend,std,mean,best_fit,worst_fit
+styblinski,24,431.45925426483154,17.977468927701313,85.41535017884851,-660.8323777159695,[-893.89670628],[-555.54763503]
